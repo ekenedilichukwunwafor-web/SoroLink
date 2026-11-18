@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "description": "Esure: Test with confidence. Build on Stellar.",
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
     "check": "npm run check --workspace=esure-backend && npm run check --workspace=esure-frontend && npm run check --workspace=esure-cli"
   },
